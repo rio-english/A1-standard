@@ -1,7 +1,7 @@
 {
  "name": "Rio English Learning",
  "short_name": "Rio English",
- "description": "嘉怡的英语学习网站（LIFE Beginner A1）· 平板/电脑版",
+ "description": "Rio 的英语学习网站（LIFE Beginner A1）· 平板/电脑版",
  "lang": "zh-CN",
  "start_url": "./index.html",
  "scope": "./",

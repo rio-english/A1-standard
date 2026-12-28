@@ -177,4 +177,8 @@ if(android&&navigator.getInstalledRelatedApps){var done=false;
  try{navigator.getInstalledRelatedApps().then(function(a){if(done)return;done=true;if(a&&a.length)installed();else steps()},function(){if(!done){done=true;steps()}})}catch(e){done=true;steps()}
  setTimeout(function(){if(!done){done=true;steps()}},400)}
 else steps();
-})();</script></body></html>
+})();</script><script id="rio-kqback">(function(){try{var m=/[?&]kqback=([^&#]+)/.exec(location.search);if(!m)return;
+var t=decodeURIComponent(m[1]);if(!/^(\.\.\/)+[a-z0-9]+\/kq\/kq-[a-z]+\.html(#[A-Za-z0-9_-]+)?$/.test(t))return;
+var a=document.createElement('a');a.href=t;a.id='rio-kqback-btn';a.textContent='\u2190 回到综合复习';
+a.style.cssText='position:fixed;left:50%;transform:translateX(-50%);bottom:calc(14px + env(safe-area-inset-bottom));z-index:99996;background:#C8102E;color:#fff;font:800 20px/1 system-ui,"PingFang SC","Microsoft YaHei",sans-serif;padding:14px 22px;border-radius:999px;text-decoration:none;box-shadow:0 4px 14px rgba(0,0,0,.3);white-space:nowrap';
+(document.body||document.documentElement).appendChild(a);}catch(e){}})();</script></body></html>
